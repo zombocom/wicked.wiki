@@ -1,9 +1,10 @@
-If you're using Wicked feel free to add your site here, just mention your name and how to get to the Wizard.
+If you're using Wicked add your site to the bottom of the list, just mention your name and how to get to the Wizard.
 
-Example: 
+## Websites Using Wicked
+
 
 [Hourschool](http://hourschool.com): After User Signup
 
 
-Websites Using Wicked
-=====================
+
+### Thanks
