@@ -116,7 +116,7 @@ class Product < ActiveRecord::Base
   end
 
   def active_or_price?
-    status.include?('name') || active?
+    status.include?('price') || active?
   end
 
   def active_or_category?
