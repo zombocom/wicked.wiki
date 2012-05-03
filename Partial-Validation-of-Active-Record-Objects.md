@@ -10,12 +10,12 @@ class Product < ActiveRecord::Base
   validates :name, :price, :category, :presence => true
 
 end
-````
+```
 
-So we have a product that relies on name, price, and category to all be there. Lets take a look at a simple Wizard controller for ProductController.
+So we have a product that relies on name, price, and category to all be there. Lets take a look at a simple Wizard controller we'll make a Products::BuildController. It is located at `app/controllers/products/build_controller.rb`
 
 ```ruby
-class ProductController < ApplicationController
+class Products::BuildController < ApplicationController
   include Wicked::Wizard
 
   steps :add_name, :add_price, :add_category
@@ -41,6 +41,14 @@ end
 ```
 
 Here the create action won't work because our product didn't save. OhNo!
+
+**Note:** that since Wicked uses our `:id` parameter we will need to have a route that also includes `:product_id` for instance `/products/:product_id/build/:id`. This is one way to generate that route:
+
+```ruby
+  resources :products do
+    resources :build
+  end
+```
 
 ## The Solution
 
@@ -82,7 +90,7 @@ Now we can create our `Product` and we won't have any validation errors, when th
 
 
 ```ruby
-class ProductController < ApplicationController
+class Products::BuildController < ApplicationController
   include Wicked::Wizard
 
   steps :add_name, :add_price, :add_category
@@ -126,7 +134,7 @@ class Product < ActiveRecord::Base
 end
 ````
 
-Then in our ProductController Wizard we can set the status to the current step name in in our update.
+Then in our Products::BuildController Wizard we can set the status to the current step name in in our update.
 
 
 ```ruby
