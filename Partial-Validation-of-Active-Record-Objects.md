@@ -8,7 +8,6 @@ We want to build an object in several different steps but we can't because that 
 ```ruby
 class Product < ActiveRecord::Base
   validates :name, :price, :category, :presence => true
-
 end
 ```
 
@@ -64,7 +63,7 @@ class ProductStatus < ActiveRecord::Migration
     remove_column :product, :status
   end
 end
-````
+```
 
 Now we want to add an `active` state to our `Product` model.
 
@@ -72,7 +71,7 @@ Now we want to add an `active` state to our `Product` model.
   def active?
     status == 'active'
   end
-````
+```
 
 And we can add a conditional validation to our model.
 
@@ -101,7 +100,7 @@ class Products::BuildController < ApplicationController
     @product.update_attributes(params[:product])
     render_wizard @product
   end
-
+end
 ```
 
 ## Great, but...
@@ -130,9 +129,8 @@ class Product < ActiveRecord::Base
   def active_or_category?
     status.include?('category') || active?
   end
-
 end
-````
+```
 
 Then in our Products::BuildController Wizard we can set the status to the current step name in in our update.
 
@@ -145,7 +143,7 @@ Then in our Products::BuildController Wizard we can set the status to the curren
     @product.update_attributes(params[:product])
     render_wizard @product
   end
-````
+```
 
 
 So on the `:add_name` step `status.include?('name')` will be `true` and our product will not save if it isn't present. So in the update action of our controller if `@product.save` returns false then the `render_wizard @product` will direct the user back to the same step `:add_name`. We still set our status to active on the last step since we want all of our validations to run.
