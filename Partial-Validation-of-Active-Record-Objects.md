@@ -45,7 +45,7 @@ Here the create action won't work because our product didn't save. OhNo!
 
 ```ruby
   resources :products do
-    resources :build
+    resources :build, controller: 'products/build'
   end
 ```
 
