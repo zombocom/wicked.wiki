@@ -138,7 +138,7 @@ Then in our Products::BuildController Wizard we can set the status to the curren
 ```ruby
   def update
     @product = Product.find(params[:product_id])
-    params[:product][:status] = step
+    params[:product][:status] = step.to_s
     params[:product][:status] = 'active' if step == steps.last
     @product.update_attributes(params[:product])
     render_wizard @product
