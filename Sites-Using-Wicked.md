@@ -2,8 +2,8 @@ If you're using Wicked add your site to the bottom of the list, just mention you
 
 ## Websites Using Wicked
 
-* [Hourschool](http://hourschool.com): After User Signup
-* [Superhero Studios](http://superhero-studios.com): Project Planner
+* **[Hourschool](http://hourschool.com):** After User Signup
+* **[Superhero Studios](http://superhero-studios.com):** Project Planner
 
 
 ### Thanks
