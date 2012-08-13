@@ -4,6 +4,7 @@ If you're using Wicked add your site to the bottom of the list, just mention you
 
 * **[Hourschool](http://hourschool.com):** After User Signup
 * **[Superhero Studios](http://superhero-studios.com):** Project Planner
+* **[Goalize Me!](http://www.goalizeme.com):** After First Signup
 
 
 ### Thanks
