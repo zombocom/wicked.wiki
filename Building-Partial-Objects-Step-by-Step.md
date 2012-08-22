@@ -38,16 +38,18 @@ class Products::BuildController < ApplicationController
   end
 end
 ```
-
-Here the create action won't work because our product didn't save. OhNo!
-
-**Note:** that since Wicked uses our `:id` parameter we will need to have a route that also includes `:product_id` for instance `/products/:product_id/build/:id`. This is one way to generate that route:
+Since Wicked uses our `:id` parameter we will need to have a route that also includes `:product_id` for instance `/products/:product_id/build/:id`. This is one way to generate that route:
 
 ```ruby
   resources :products do
     resources :build, controller: 'products/build'
   end
 ```
+
+This also means to get to the create action we don't have a `product_id` yet so we can either create this object in another controller and redirect to the wizard, or we can use a route with a placeholder `product_id` such as `[POST] /products/building/build` inorder to hit this create action. 
+
+We also have another problem, if we've added validations to our product requiring fields that are set later in the wizard, it will fail to store to the database. How can we keep all of our validations, but let this invalid object save to the database? 
+
 
 ## The Solution
 
