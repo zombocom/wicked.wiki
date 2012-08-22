@@ -46,7 +46,7 @@ Since Wicked uses our `:id` parameter we will need to have a route that also inc
   end
 ```
 
-This also means to get to the create action we don't have a `product_id` yet so we can either create this object in another controller and redirect to the wizard, or we can use a route with a placeholder `product_id` such as `[POST] /products/building/build` inorder to hit this create action. 
+This also means to get to the create action we don't have a `product_id` yet so we can either create this object in another controller and redirect to the wizard, or we can use a route with a placeholder `product_id` such as `[POST] /products/building/build` in order to hit this create action. 
 
 We also have another problem, if we've added validations to our product requiring fields that are set later in the wizard, it will fail to store to the database. How can we keep all of our validations, but let this invalid object save to the database? 
 
