@@ -1,0 +1,1 @@
+This page has been moved https://github.com/schneems/wicked/wiki/Building-Partial-Objects-Step-by-Step
