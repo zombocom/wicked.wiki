@@ -33,7 +33,7 @@ end
 
 Basically a bunch of validations that get triggered depending on the current_step that the wizard form is on. I have three steps in my wizard: name, address and email.
 
-I found success a factory like this:
+I found success with a factory like this:
 
 ```ruby
 FactoryGirl.define do 
