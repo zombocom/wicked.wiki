@@ -107,7 +107,7 @@ end
 
 ## Great, but...
 
-So that works well, but what if we want to disallow a user to go to the next step unless they've properly set the value before it. We'll need to split up or validations to support multiple conditional validations.
+So that works well, but what if we want to disallow a user to go to the next step unless they've properly set the value before it. We'll need to split up our validations to support multiple conditional validations.
 
 
 ```ruby
