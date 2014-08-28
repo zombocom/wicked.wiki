@@ -5,6 +5,7 @@ If you're using Wicked add your site to the bottom of the list, just mention you
 * **[Hourschool](http://hourschool.com):** After User Signup
 * **[Superhero Studios](http://superhero-studios.com):** Project Planner
 * **[Goalize Me!](http://www.goalizeme.com):** After First Signup
-
+* **[scarver2](http://www.mercuryflight.com):** Registration
+* **[a1web](http://www.aceclifehealthtrust.com):** Enrollment Form With Health Statement
 
 ### Thanks
