@@ -62,7 +62,7 @@ class ProductStatus < ActiveRecord::Migration
   end
 
   def down
-    remove_column :product, :status
+    remove_column :products, :status
   end
 end
 ```
