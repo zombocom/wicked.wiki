@@ -4,7 +4,7 @@
 
 Here is an example: 
 
-```r
+```ruby
 class BookStepsController < ApplicationController
   include Wicked::Wizard
   steps :name, :author
