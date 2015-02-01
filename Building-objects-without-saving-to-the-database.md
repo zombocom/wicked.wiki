@@ -52,6 +52,8 @@ end
 # Gemfile
 gem 'activerecord-session_store', github: 'rails/activerecord-session_store'
 ```
+
+```
 # config/initializers/session_store
 Rails.application.config.session_store :active_record_store
 ```
