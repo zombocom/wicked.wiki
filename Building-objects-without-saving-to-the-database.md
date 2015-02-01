@@ -48,12 +48,12 @@ end
 
 **Note:** If you get a ```ActionDispatch::Cookies::CookieOverflow``` error you have reached your 4k limit in the session store. To fix this you'll need to use the active record store rather than the cookie store:
 
+**Gemfile**
 ```ruby
-# Gemfile
 gem 'activerecord-session_store', github: 'rails/activerecord-session_store'
 ```
 
-```
-# config/initializers/session_store
+**config/initializers/session_store**
+```ruby
 Rails.application.config.session_store :active_record_store
 ```
