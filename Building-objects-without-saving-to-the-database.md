@@ -1,4 +1,4 @@
-**Problem:** I wan't to use multi step forms though I don't want incomplete records saved to the database every time a user does not complete the form. 
+**Problem:** I want to use multi step forms though I don't want incomplete records saved to the database every time a user does not complete the form. 
 
 **Solution:** One way to solve this issue is to save your record to the session store and retrieve it when you're ready to save it. 
 
