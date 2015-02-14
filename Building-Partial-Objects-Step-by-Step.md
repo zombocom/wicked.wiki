@@ -157,7 +157,7 @@ What you're trying to do is fairly complicated, we're essentially turning our Pr
 
 ## Cleaning up
 
-If you have conditional validation it can be easy to have incomplete Product's laying around in your database, you should set up a sweeper task using something like Cron, or Heroku's scheduler to clean up Product's that are not complete.
+If you have conditional validation it can be easy to have incomplete Products laying around in your database, you should set up a sweeper task using something like Cron, or Heroku's scheduler to clean up Products that are not complete.
 
 `lib/tasks/cleanup.rake`
 
