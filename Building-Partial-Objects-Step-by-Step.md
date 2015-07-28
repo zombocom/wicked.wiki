@@ -55,6 +55,8 @@ We also have another problem, if we've added validations to our product requirin
 
 The best way to build an object incrementally with validations is to save the state of our product in the database and use conditional validation. To do this we're going to add a `status` field to our `Product` class.
 
+**Notice:** Another method for partial validations, which might be considered more flexible by some users (allowing for easy validation testing inside model tests), was described by Josh McArthur [here](http://brains.rabid.co.nz/2014/09/29/rails-multistep-forms.html).
+
 ```ruby
 class ProductStatus < ActiveRecord::Migration
   def up
