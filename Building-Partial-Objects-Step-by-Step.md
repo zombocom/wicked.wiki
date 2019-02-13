@@ -7,7 +7,7 @@ We want to build an object in several different steps but we can't because that 
 
 ```ruby
 class Product < ActiveRecord::Base
-  validates :name, :price, :category, :presence => true
+  validates :name, :price, :category, presence: true
 end
 ```
 
@@ -34,7 +34,7 @@ class Products::BuildController < ApplicationController
 
   def create
     @product = Product.create
-    redirect_to wizard_path(steps.first, :product_id => @product.id)
+    redirect_to wizard_path(steps.first, product_id: @product.id)
   end
 end
 ```
@@ -59,12 +59,8 @@ The best way to build an object incrementally with validations is to save the st
 
 ```ruby
 class ProductStatus < ActiveRecord::Migration
-  def up
+  def change
     add_column :products, :status, :string
-  end
-
-  def down
-    remove_column :products, :status
   end
 end
 ```
@@ -81,7 +77,7 @@ And we can add a conditional validation to our model.
 
 ```ruby
 class Product < ActiveRecord::Base
-  validates :name, :price, :category, :presence => true, :if => :active?
+  validates :name, :price, :category, presence: true, if: :active?
 
   def active?
     status == 'active'
@@ -114,9 +110,9 @@ So that works well, but what if we want to disallow a user to go to the next ste
 
 ```ruby
 class Product < ActiveRecord::Base
-  validates :name,      :presence => true, :if => :active_or_name?
-  validates :price,     :presence => true, :if => :active_or_price?
-  validates :category,  :presence => true, :if => :active_or_category?
+  validates :name,      presence: true, if: :active_or_name?
+  validates :price,     presence: true, if: :active_or_price?
+  validates :category,  presence: true, if: :active_or_category?
 
   def active?
     status == 'active'
