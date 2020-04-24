@@ -1,6 +1,6 @@
 I created a helper method to quickly show a step count to the end user. The method feels a bit dirty (I think some Rubyists here might be able to clean  this up) but it gets the job done. The objective of this code is to output a dynamic progress counter ("4/13") so it can be used in a context like "Question Set 4/13".
 
-1. Put this method in your...StepsHelper.rb file
+1. Put this method in your ...StepsHelper.rb file
 
 ```
 def step_progress
