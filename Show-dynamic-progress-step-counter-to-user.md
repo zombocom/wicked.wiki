@@ -11,7 +11,7 @@ def step_progress
   current_step_position = step_index_results.first + 1 
 
   # get total number of steps
-  total_step_count = wizard_steps.size
+  total_step_count = wizard_steps.size + 1
 
   "#{current_step_position}/#{total_step_count}"
 end
