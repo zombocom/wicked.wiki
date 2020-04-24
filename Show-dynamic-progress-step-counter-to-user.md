@@ -18,4 +18,4 @@ I created a helper method to quickly show a step count to the end user. The meth
   end
 ```
 
-2. In your view call "will_questionnaire_step_progress"
+2. In your view call "step_progress"
