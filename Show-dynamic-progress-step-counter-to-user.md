@@ -7,11 +7,10 @@ def step_progress
   # get current step's relative position
   step_index = wizard_steps.each_with_index.select { |i, idx| i =~ /#{step}/}
   step_index_results = step_index.map! { |i| i[1] }
-  # nb// adjust to account for array starting index at 0
-  current_step_position = step_index_results.first + 1 
+  current_step_position = step_index_results.first + 1 # nb// adjust to account for array starting index at 0
 
   # get total number of steps
-  total_step_count = wizard_steps.size + 1
+  total_step_count = wizard_steps.size + 1 # nb// adjust to account for array starting index at 0
 
   "#{current_step_position}/#{total_step_count}"
 end
