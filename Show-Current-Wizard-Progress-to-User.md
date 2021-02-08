@@ -1,6 +1,6 @@
 1. your_wizard_controller.rb:
 
-```
+```ruby
   before_action :set_progress, only: [:show]
   private
     def set_progress
@@ -14,7 +14,7 @@
 2. your_wizard_view.html.haml:
 (using bootstrap + haml)
 
-```
+```haml
   .progress
     .progress-bar{style: "width: #{@progress}%"}
 ```
