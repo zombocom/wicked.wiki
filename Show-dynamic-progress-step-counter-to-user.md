@@ -2,7 +2,7 @@ I created a helper method to quickly show a step count to the end user. The meth
 
 1. Put this method in your ...StepsHelper.rb file
 
-```
+```ruby
   def step_progress
     # get current step's relative position
     step_index = wizard_steps.each_with_index.select { |i, idx| i =~ /#{step}/}
