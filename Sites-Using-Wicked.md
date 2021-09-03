@@ -11,5 +11,6 @@ If you're using Wicked add your site to the bottom of the list, just mention you
 * **[KickoffLabs](https://kickofflabs.com/):** Onboarding and step by step creating a campaign. You can see visuals of the steps here: [https://dribbble.com/shots/2692408-Onboarding-Steps](https://dribbble.com/shots/2692408-Onboarding-Steps)
 
 * **[Uteepi](https://uteepi.com/):** Step by step listing creation with sidebar. You can see the screenshots of the steps here:[https://www.dropbox.com/s/pr12j05aacjafua/Listing%20form.png?dl=0](https://www.dropbox.com/s/pr12j05aacjafua/Listing%20form.png?dl=0)
+* **[Jute Pages](http://www.hellojute.com):** After Signup, we use Wicked to walk you through setting up your site
 
 ### Thanks
