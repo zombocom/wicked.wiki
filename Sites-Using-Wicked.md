@@ -12,5 +12,6 @@ If you're using Wicked add your site to the bottom of the list, just mention you
 
 * **[Uteepi](https://uteepi.com/):** Step by step listing creation with sidebar. You can see the screenshots of the steps here:[https://www.dropbox.com/s/pr12j05aacjafua/Listing%20form.png?dl=0](https://www.dropbox.com/s/pr12j05aacjafua/Listing%20form.png?dl=0)
 * **[Jute Pages](http://www.hellojute.com):** After Signup, we use Wicked to walk you through setting up your site
+* **[CareerUp](https://app.remoteinternships.com):** After sign-up as a new candidate, we use Wicked to complete your candidate profile. After enrolment, we use it again for program onboarding.
 
 ### Thanks
